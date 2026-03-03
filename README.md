@@ -86,8 +86,8 @@ python3 train.py
 ## 실시간 추론​
 ```
 python3 val.py
-    -- 파이프라인
-    -- 카메라 토픽 수신 → 전처리 → 모델 추론 → Twist(linear.x=0.3, angular.z=예측값) 발행
+    파이프라인 :
+    카메라 토픽 수신 → 전처리 → 모델 추론 → Twist(linear.x=0.3, angular.z=예측값) 발행
 ```
 
 ---
